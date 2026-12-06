@@ -6,6 +6,7 @@ set(CMAKE_USER_MAKE_RULES_OVERRIDE_Fortran
   "${CMAKE_CURRENT_SOURCE_DIR}/cmake/fortran_flags_override.cmake")
 
 project(libMBD
+    VERSION 0.16.0
     DESCRIPTION "Many-body dispersion library"
     LANGUAGES Fortran C)
 
